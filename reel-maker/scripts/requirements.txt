@@ -1,0 +1,14 @@
+# Direct dependencies, held where ready-built packages exist for Python 3.10 to 3.13 on Linux, both Macs and Windows.
+numpy==2.2.6; python_version < "3.11"
+numpy==2.3.5; python_version >= "3.11"
+scipy==1.15.3; python_version < "3.11"
+scipy==1.17.1; python_version >= "3.11"
+rembg==2.0.69; python_version < "3.11"
+rembg==2.0.91; python_version >= "3.11"
+pillow==12.3.0; python_version < "3.11"
+pillow==13.0.0; python_version >= "3.11"
+opencv-python-headless==4.11.0.86
+onnxruntime==1.23.2
+numba==0.62.1
+pymatting==1.1.16
+pocketsphinx==5.0.4

@@ -1,0 +1,9 @@
+{
+  "name": "reel-maker",
+  "version": "1.6.0",
+  "description": "Make a vertical reel or wide video from one sentence: photos, cut-outs, type, music and sound, timed to a voice.",
+  "license": "MIT",
+  "author": {
+    "name": "claudeworkflows"
+  }
+}

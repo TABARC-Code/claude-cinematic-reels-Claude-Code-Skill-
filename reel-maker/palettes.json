@@ -1,0 +1,11 @@
+{
+ "navy-scarlet":     {"dark":"#03203D","light":"#FFFFFF","accent":"#EB2F33","mid":"#639CC5","mood":"confident bold fashion power launch sport work"},
+ "mocha-watermelon": {"dark":"#474329","light":"#F0E5DB","accent":"#FC75B4","mood":"fashion beauty playful lifestyle shop creative"},
+ "espresso-tangerine":{"dark":"#2B1B14","light":"#F7EFE2","accent":"#F28C28","mood":"coffee food warm morning bakery craft home"},
+ "forest-mustard":   {"dark":"#12332B","light":"#EFEAD8","accent":"#E9B44C","mood":"nature garden outdoors calm walking sustainable history"},
+ "ink-signal":       {"dark":"#141414","light":"#F5F2EA","accent":"#FFD400","mood":"tech productivity news warning focus tools writing"},
+ "plum-coral":       {"dark":"#2E1A33","light":"#F6E9EF","accent":"#FF7A59","mood":"music evening art story books fiction party"},
+ "harbour-coral":    {"dark":"#0E2F35","light":"#E8F1EF","accent":"#FF6B4A","mood":"travel sea health explain learning science"},
+ "oxblood-brass":    {"dark":"#3B0D11","light":"#F2E3D0","accent":"#D9A441","mood":"vintage luxury whisky heritage gothic games wargaming"},
+ "slate-mint":       {"dark":"#1F2A30","light":"#F1F5F2","accent":"#5FD3A6","mood":"money finance software wellbeing clean fresh study"}
+}
